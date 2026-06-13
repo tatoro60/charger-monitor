@@ -35,3 +35,5 @@ jobs:
           DRIVE_ROOT_FOLDER: API_Logs
           TZ_OFFSET_HOURS: '4'
         run: node monitor.js
+
+# redeploy trigger
