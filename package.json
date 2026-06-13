@@ -1,0 +1,12 @@
+{
+  "name": "charger-monitor",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Serverless Team Energy charger monitor (GitHub Actions + Google Drive)",
+  "scripts": {
+    "start": "node monitor.js"
+  },
+  "dependencies": {
+    "googleapis": "^144.0.0"
+  }
+}

@@ -1,0 +1,5 @@
+# NEVER commit credentials — the service-account key goes in GitHub Secrets only.
+*.json
+!package.json
+!package-lock.json
+node_modules/
