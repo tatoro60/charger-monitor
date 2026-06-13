@@ -64,6 +64,8 @@ async function fetchTeamEnergy(ts) {
           price: c.price ?? null,
           status_code: String(c.status),
           status: TE_STATUS[String(c.status)] || `status_${c.status}`,
+          state_of_battery: c.stateOfBattery ?? null,   // car's SoC % (0 when not reported)
+          status_text: c.statusDescription ?? null,
         });
       }
     }
